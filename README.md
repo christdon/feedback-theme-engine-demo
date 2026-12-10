@@ -1,6 +1,6 @@
 # feedback-theme-engine
 
-[![CI](https://github.com/mikkoatienza/feedback-theme-engine-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/mikkoatienza/feedback-theme-engine-demo/actions/workflows/ci.yml)
+[![CI](https://github.com/christdon/feedback-theme-engine-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/christdon/feedback-theme-engine-demo/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 Turn customer call transcripts into a **living board of product themes**. Rebuild it every night, and the decisions your product team made (resolved, dismissed) carry over to the next run.
@@ -26,7 +26,7 @@ This is a starter framework, not a hosted product. It works offline with rule-ba
 
 ## Quickstart
 ```bash
-pip install "git+https://github.com/mikkoatienza/feedback-theme-engine-demo"
+pip install "git+https://github.com/christdon/feedback-theme-engine-demo"
 feedback-themes init                                   # writes themes.yaml
 feedback-themes --db themes.db rebuild ./transcripts -c themes.yaml
 feedback-themes --db themes.db list
